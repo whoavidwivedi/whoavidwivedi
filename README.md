@@ -8,7 +8,7 @@ I build web applications with a focus on real-time communication, the APIs that 
 
 - **[Better Space](https://github.com/whoavidwivedi/better-space)** — Browser-based voice rooms built with LiveKit and WebRTC. Anyone with a room link can join without an account, and rooms close when the last person leaves. [Open Better Space](https://space.whoavidwivedi.work)
 - **[Frames](https://github.com/whoavidwivedi/frames)** — A native, hardware-accelerated video player and dashboard for macOS on Apple silicon, written in Swift.
-- **[Wordloom Studio](https://github.com/whoavidwivedi/wordloom-studio)** — A naming tool that generates short, word-like names from English letter patterns. Built on [Neeraj Dalal’s Wordloom](https://github.com/nrjdalal/wordloom). [Open Wordloom Studio](https://wordloom-studio.whoavidwivedi.work)
+- **[Wordloom Studio](https://github.com/whoavidwivedi/wordloom-studio)** — A naming tool that generates short, word-like names from English letter patterns. [Open Wordloom Studio](https://wordloom-studio.whoavidwivedi.work)
 
 ## Experience
 
