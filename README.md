@@ -1,35 +1,20 @@
 # Avi Dwivedi
 
-I design and build software, from the systems underneath to the details people notice.
+I build web applications with a focus on real-time communication, the APIs that support it, and interfaces that give people clear feedback. Teaching programming pushed me to write code I can explain clearly.
 
-## About me
+[Portfolio](https://whoavidwivedi.work) · [LinkedIn](https://linkedin.com/in/whoavidwivedi) · [Resume](https://drive.google.com/file/d/11X4aurZIyXi59lym2Fs8QQwaojPnNe7X/view) · [Email](mailto:theavidwivedi@gmail.com) · [X](https://x.com/whoavidwivedi)
 
-I like building useful things, teaching what I know and learning what I don't.
+## Selected projects
 
-Most of my work sits where live systems meet the screen: voice rooms that connect people in real time, the APIs behind them, and the interfaces people actually touch. I care a lot about that last part. Motion, feedback and small details should feel like part of how something works, never like decoration.
-
-Teaching shaped how I build. Explaining code to someone else is the fastest way I know to find out what I don't understand yet, and it made me write simpler, clearer software.
+- **[Better Space](https://github.com/whoavidwivedi/better-space)** — Browser-based voice rooms built with LiveKit and WebRTC. Anyone with a room link can join without an account, and rooms close when the last person leaves. [Open Better Space](https://space.whoavidwivedi.work)
+- **[Frames](https://github.com/whoavidwivedi/frames)** — A native, hardware-accelerated video player and dashboard for macOS on Apple silicon, written in Swift.
+- **[Wordloom Studio](https://github.com/whoavidwivedi/wordloom-studio)** — A naming tool that generates short, word-like names from English letter patterns. Built on [Neeraj Dalal’s Wordloom](https://github.com/nrjdalal/wordloom). [Open Wordloom Studio](https://wordloom-studio.whoavidwivedi.work)
 
 ## Experience
 
-**Intern** at [takeUforward](https://takeuforward.org)<br>
-<sub>Sep 2025 to May 2026</sub>
+- **Intern**, [takeUforward](https://takeuforward.org) · Sep 2025 – May 2026
+- **Coding Educator**, BrightCHAMPS · Sep 2024 – Feb 2025
 
-**Coding educator** at BrightCHAMPS<br>
-<sub>Sep 2024 to Feb 2025</sub>
+## Technologies
 
-## What I work with
-
-TypeScript, React and Next.js for the front end, with Tailwind CSS, shadcn/ui, Base UI and Motion for components and animation. Bun and Go on the server, and LiveKit with WebRTC for real-time audio.
-
-## Recent work
-
-**[Better Space](https://space.whoavidwivedi.work)** is live voice rooms in your browser, no account needed. When the last person leaves, the room is gone, with no history and no recordings.<br>
-<sub>LiveKit · [Source](https://github.com/whoavidwivedi/better-space)</sub>
-
-**[Wordloom Studio](https://wordloom-studio.whoavidwivedi.work)** helps founders find a name. Pick a length or a few letters and it suggests short, made-up names that sound like real words.<br>
-<sub>Built on [Wordloom](https://github.com/nrjdalal/wordloom) by Neeraj Dalal · [Source](https://github.com/whoavidwivedi/wordloom-studio)</sub>
-
-## Find me
-
-[whoavidwivedi.work](https://whoavidwivedi.work) · [X](https://x.com/whoavidwivedi) · [LinkedIn](https://linkedin.com/in/whoavidwivedi) · [Resume](https://drive.google.com/file/d/11X4aurZIyXi59lym2Fs8QQwaojPnNe7X/view) · theavidwivedi@gmail.com
+I build interfaces with TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, Base UI, and Motion. I use Bun and Go on the server and LiveKit and WebRTC for real-time audio.
